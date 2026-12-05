@@ -1,4 +1,3 @@
-# computational-auditory-pareidolia
 # Computational Auditory Pareidolia: Benchmarking ASR Hallucinations in Modulated Mechanical Fan Noise
 
 **[📄 Read Full Research Paper (PDF)](./Computational_Auditory_Pareidolia_Sanyam_Madan(final).pdf)** • **[🐍 Python Pipeline](./analyze_fan_audio.py)** • **[📊 Benchmark Dataset (CSV)](./final_benchmark.csv)**

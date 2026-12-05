@@ -1,9 +1,8 @@
 # computational-auditory-pareidolia
 # Computational Auditory Pareidolia: Benchmarking ASR Hallucinations in Modulated Mechanical Fan Noise
 
-[![Paper PDF](https://shields.io)](./Computational_Auditory_Pareidolia_Sanyam_Madan-v3.pdf)
-[![Python 3.10+](https://shields.io)](https://python.org)
-[![License: MIT](https://shields.io)](https://opensource.org)
+**[📄 Read Full Research Paper (PDF)](./Computational_Auditory_Pareidolia_Sanyam_Madan-v3.pdf)** • **[🐍 Python Pipeline](./analyze_fan_audio.py)** • **[📊 Benchmark Dataset (CSV)](./final_benchmark.csv)**
+
 
 > **Why do rotating fans sometimes sound like they are whispering words—and do AI speech-recognition models hear them too?**  
 > This repository contains the reproducible signal-processing pipeline, benchmark datasets, spectrograms, and IEEE-formatted research paper investigating **computational auditory pareidolia** across **OpenAI Whisper** and **Meta Wav2Vec 2.0**.
